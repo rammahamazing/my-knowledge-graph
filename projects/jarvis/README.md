@@ -17,9 +17,12 @@
 
 المشروع في مرحلة التهيئة. لم تُنشأ مهارات قابلة للتشغيل بعد ولا توجد جدولة مفعلة.
 
+تمت إضافة Adapter مبدئي وآمن لـ HMIP (`hmip_adapter.py`) يقرأ OmniRoute وKnowledge Graph ويُفوّض إلى المتخصصين المسموحين فقط. لا توجد استدعاءات حية أو جدولة أو مفاتيح مخزنة في المستودع.
+
 ## الخطة المعتمدة
 
 - وثيقة الخطة: `docs/Jarvis_MAESTRO_Development_Plan.md`
+- تكامل HMIP وآلية Adapter: `docs/HMIP_Integration.md`
 - دليل البناء المختصر: `docs/Jarvis-دليل-البناء.md`
 - مجموعة برومبتات البناء: `docs/jarvis_prompts.md`
 - المعمارية: `DEFAULT`, `MAESTRO`, `HEALTH`, `CAR`, `WORK`, `LEARN`

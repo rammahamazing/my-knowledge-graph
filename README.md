@@ -43,6 +43,7 @@ Private knowledge repository for notes, research, and AI project materials. Orig
 Jarvis is maintained as a separate project under `projects/jarvis/`, alongside the existing LLM Council materials. Its documents cover the phased MAESTRO architecture, approval gates, knowledge workflows, skills, model routing, dashboard, voice, scheduling, and evaluation.
 
 - [Jarvis project overview](projects/jarvis/README.md)
+- [HMIP integration adapter and policy](projects/jarvis/docs/HMIP_Integration.md)
 - [MAESTRO development plan](projects/jarvis/docs/Jarvis_MAESTRO_Development_Plan.md)
 - [Jarvis build guide and prompts](projects/jarvis/docs/Jarvis-دليل-البناء.md)
 - [Additional Jarvis prompts](projects/jarvis/docs/jarvis_prompts.md)
