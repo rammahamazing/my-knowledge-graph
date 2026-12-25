@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "name": "my-knowledge-graph",
+  "nodes": [
+    {"id": "repository", "type": "repository", "label": "my-knowledge-graph", "path": "."},
+    {"id": "jarvis", "type": "project", "label": "Jarvis / MAESTRO", "path": "projects/jarvis/", "status": "planning"},
+    {"id": "council-v2", "type": "project", "label": "Council v2", "path": "projects/council-v2/", "status": "reference"},
+    {"id": "council-ultimate", "type": "project", "label": "LLM Council Ultimate v2", "path": "projects/llm-council-v2/", "status": "extracted"},
+    {"id": "council-windows", "type": "project", "label": "LLM Council Windows", "path": "projects/llm-council-windows/", "status": "extracted"},
+    {"id": "council-spec", "type": "note", "label": "AI Coding Council specification", "path": "notes/ai-coding-council-spec.md"},
+    {"id": "council-integrated-ar", "type": "note", "label": "Integrated LLM Council v2 (Arabic)", "path": "notes/النسخة المتكاملة لمشروع مجلس النماذج (LLM Council v2).markdown"},
+    {"id": "hermes-skill", "type": "note", "label": "Hermes skill", "path": "notes/HERMES_SKILL.md"},
+    {"id": "drive-readme", "type": "note", "label": "Drive README", "path": "notes/drive-README.md"},
+    {"id": "platform-research", "type": "research", "label": "Platform research", "path": "research/المنصة.docx"},
+    {"id": "archive-council-v2", "type": "archive", "label": "Council v2 ZIP", "path": "archives/council-v2.zip"},
+    {"id": "archive-ultimate", "type": "archive", "label": "LLM Council Ultimate ZIP", "path": "archives/LLM_Council_Ultimate_V3.1_All_Upgrades.zip"},
+    {"id": "archive-windows", "type": "archive", "label": "LLM Council Windows ZIP", "path": "archives/LLM_Council_Pro_Windows_Merged.zip"},
+    {"id": "image-deepseek", "type": "asset", "label": "DeepSeek share image", "path": "assets/images/deepseek_share.png"}
+  ],
+  "edges": [
+    {"from": "repository", "to": "jarvis", "relation": "contains"},
+    {"from": "repository", "to": "council-v2", "relation": "contains"},
+    {"from": "repository", "to": "council-ultimate", "relation": "contains"},
+    {"from": "repository", "to": "council-windows", "relation": "contains"},
+    {"from": "archive-council-v2", "to": "council-v2", "relation": "extracts_to"},
+    {"from": "archive-ultimate", "to": "council-ultimate", "relation": "extracts_to"},
+    {"from": "archive-windows", "to": "council-windows", "relation": "extracts_to"},
+    {"from": "council-spec", "to": "council-v2", "relation": "defines"},
+    {"from": "council-integrated-ar", "to": "council-ultimate", "relation": "documents"},
+    {"from": "hermes-skill", "to": "council-v2", "relation": "configures"},
+    {"from": "drive-readme", "to": "repository", "relation": "documents_import"},
+    {"from": "platform-research", "to": "council-v2", "relation": "informs"},
+    {"from": "platform-research", "to": "council-ultimate", "relation": "informs"},
+    {"from": "image-deepseek", "to": "repository", "relation": "illustrates"},
+    {"from": "council-v2", "to": "council-ultimate", "relation": "evolved_into"},
+    {"from": "council-ultimate", "to": "council-windows", "relation": "variant_of"},
+    {"from": "jarvis", "to": "council-ultimate", "relation": "can_use"},
+    {"from": "jarvis", "to": "council-windows", "relation": "can_use"}
+  ]
+}

@@ -2,6 +2,17 @@
 
 Private knowledge repository for notes, research, and AI project materials. Original source files are preserved below; this root README consolidates their readable text so Graphify can index the collection.
 
+## Quick navigation
+
+- [Repository catalog](CATALOG.md) — concise index of projects, sources, and archives.
+- [Jarvis / MAESTRO](projects/jarvis/README.md) — personal-assistant architecture and build plan.
+- [LLM Council Ultimate](projects/llm-council-v2/README.md) — web dashboard, CLI, and agent platform.
+- [LLM Council Windows](projects/llm-council-windows/README_AR.md) — Hermes and OmniRoute Windows edition.
+- [Council v2](projects/council-v2/SKILL.md) — original Hermes council skill and scripts.
+- [Notes](notes/README.md) — original Markdown imports.
+- [Research](research/README.md) — original research document.
+- [Archives](archives/) — unchanged source ZIP files.
+
 ## Organization
 - `notes/` — four original Markdown documents copied from Google Drive.
 - `research/المنصة.docx` — original Word document; its extracted text is included below.
@@ -9,7 +20,7 @@ Private knowledge repository for notes, research, and AI project materials. Orig
 - `archives/` — the original ZIP archives, preserved unchanged.
 - `projects/` — safely extracted source files from both archives (not executed).
 - `projects/jarvis/` — Jarvis / MAESTRO assistant project, its development plan, and build guide.
-- `graphify-out/` — reserved for generated Graphify artifacts.
+- `graphify-out/` — generated Graphify graph data and overview.
 
 ## Google Drive import and duplicate handling
 - Source folder: `1PcHmd60k9q7MuIj7It4Nu_6fpVEjmHHD`.
