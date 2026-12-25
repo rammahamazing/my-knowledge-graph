@@ -21,5 +21,6 @@
 
 - وثيقة الخطة: `docs/Jarvis_MAESTRO_Development_Plan.md`
 - دليل البناء المختصر: `docs/Jarvis-دليل-البناء.md`
+- مجموعة برومبتات البناء: `docs/jarvis_prompts.md`
 - المعمارية: `DEFAULT`, `MAESTRO`, `HEALTH`, `CAR`, `WORK`, `LEARN`
 - التنفيذ: مرحلة واحدة فقط في كل مرة، بعد اختبارها واعتماد بوابة الانتقال.
