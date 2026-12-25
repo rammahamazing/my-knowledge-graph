@@ -4,6 +4,8 @@
   "nodes": [
     {"id": "repository", "type": "repository", "label": "my-knowledge-graph", "path": "."},
     {"id": "jarvis", "type": "project", "label": "Jarvis / MAESTRO", "path": "projects/jarvis/", "status": "planning"},
+    {"id": "hmip-integration", "type": "integration", "label": "HMIP integration", "path": "projects/jarvis/docs/HMIP_Integration.md", "status": "adapter"},
+    {"id": "hmip-adapter", "type": "code", "label": "HMIP Python adapter", "path": "projects/jarvis/hmip_adapter.py", "status": "offline-tested"},
     {"id": "council-v2", "type": "project", "label": "Council v2", "path": "projects/council-v2/", "status": "reference"},
     {"id": "council-ultimate", "type": "project", "label": "LLM Council Ultimate v2", "path": "projects/llm-council-v2/", "status": "extracted"},
     {"id": "council-windows", "type": "project", "label": "LLM Council Windows", "path": "projects/llm-council-windows/", "status": "extracted"},
@@ -35,6 +37,8 @@
     {"from": "council-v2", "to": "council-ultimate", "relation": "evolved_into"},
     {"from": "council-ultimate", "to": "council-windows", "relation": "variant_of"},
     {"from": "jarvis", "to": "council-ultimate", "relation": "can_use"},
-    {"from": "jarvis", "to": "council-windows", "relation": "can_use"}
+    {"from": "jarvis", "to": "council-windows", "relation": "can_use"},
+    {"from": "jarvis", "to": "hmip-integration", "relation": "integrates"},
+    {"from": "hmip-integration", "to": "hmip-adapter", "relation": "implements"}
   ]
 }

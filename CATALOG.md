@@ -6,7 +6,7 @@ This catalog describes the contents of the knowledge repository. The original fi
 
 | Project | Location | Type | Status |
 |---|---|---|---|
-| Jarvis / MAESTRO | `projects/jarvis/` | Personal-assistant architecture and build prompts | Planning scaffold; no live agent or scheduling is configured |
+| Jarvis / MAESTRO | `projects/jarvis/` | Personal-assistant architecture and build prompts | Planning scaffold with HMIP read-only adapter; no live agent or scheduling is configured |
 | LLM Council Ultimate v2 | `projects/llm-council-v2/` | Python FastAPI agent, web UI, and CLI | Extracted source; local model/API setup is required |
 | LLM Council Windows | `projects/llm-council-windows/` | Windows PowerShell and Hermes integration | Extracted source; not tested against a live OmniRoute instance |
 | Council v2 | `projects/council-v2/` | Hermes Python scripts and skill | Reference implementation; requires local Hermes/OmniRoute |
@@ -20,6 +20,7 @@ This catalog describes the contents of the knowledge repository. The original fi
 | LLM Council v2 notes | `notes/النسخة المتكاملة لمشروع مجلس النماذج (LLM Council v2).markdown` | Integrated Arabic project build note |
 | Platform research | `research/المنصة.docx` | Original research document |
 | DeepSeek image | `assets/images/deepseek_share.png` | Original imported image |
+| HMIP integration brief | `projects/jarvis/docs/HMIP_Integration.md` | Current-state integration policy and adapter usage for Jarvis / MAESTRO |
 
 The source archive README is `notes/drive-README.md`.
 
